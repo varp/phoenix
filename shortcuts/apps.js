@@ -1,7 +1,7 @@
 const switchers = [
     ["J", HYPER, ["Zed"]],
     ["K", HYPER, ["Orca"]],
-    ["I", HYPER, ["Rex Beta"]],
+    ["I", HYPER, ["Rex"]],
     ["O", HYPER, ["DataGrip"]],
     ["L", HYPER, ["DBeaver"]],
     [";", HYPER, ["DevDocs"]],
